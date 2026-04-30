@@ -1,0 +1,66 @@
+#ram{
+    font-size: 30;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-display: block;
+}
+#jeb{
+    font-size: 30;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-display: block;
+}
+#cap{
+    font-size: 30;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-display: block;
+}
+body{
+    background-color: aquamarine;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+    font-size: large;
+}
+header{
+    background-color:wheat;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+nav a:link,a:visited{
+    color: blue;
+    text-decoration: dotted;
+    text-align: center;
+
+
+}
+nav a:hover{
+    color: blueviolet;
+}
+h1{
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: dotted;
+}
+footer{
+    background-color: black;
+    color: whitesmoke;
+    text-align: left;
+    font-size:14px;
+}
+.this{
+    color: brown;
+}
+p.how{
+    color: brown;
+
+}
+article p::first-line{
+    color:red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+article  p2::first-letter {
+    color:red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
